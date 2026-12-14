@@ -37,7 +37,7 @@ MiRAI Head connection URL(s):
   http://192.168.0.15:8000
 ```
 
-表示された LAN アドレスを MiRAI Head のサーバー URL に設定します。Whisper サーバーと同じポートは同時に使用できません。停止は `Ctrl+C` です。Windows Firewall の確認が出たら、使用するプライベートネットワークで受信を許可してください。初期設定では認証がないため、家庭内などの信頼できる LAN で使用してください。
+表示された LAN アドレスを MiRAI Head のWhisper用サーバー URL に設定します。Whisper サーバーと同じポートでの同時起動は出来ませんが、基本的に同アドレス、同ポートを設定しWhisperまたはParakeetのどちらかを起動しMiRaiHeadから接続して利用してください。停止は `Ctrl+C` です。Windows Firewall の確認が出たら、使用するプライベートネットワークで受信を許可してください。初期設定では認証がないため、家庭内などの信頼できる LAN で使用してください。
 
 ```bat
 start_mirai_parakeet_server.bat --port 8080 --device cpu
